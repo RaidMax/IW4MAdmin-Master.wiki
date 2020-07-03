@@ -1,4 +1,4 @@
-## Event Types
+## Types
 ### PenaltyCreated
 **Indicates a new penalty has been created for a client**
 | Name         | Description                     | Type   | Note |
