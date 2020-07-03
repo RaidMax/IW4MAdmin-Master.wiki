@@ -1,3 +1,7 @@
+## Description
+Events are fired off by **IW4MAdmin** instances and consumed by the master.  
+This event data is used to feed the global ban system as well as determine trust factor for clients.
+
 ## Types
 ### PenaltyCreated
 **Indicates a new penalty has been created for a client**
