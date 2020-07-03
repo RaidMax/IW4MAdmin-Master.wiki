@@ -4,7 +4,8 @@ This event data is used to feed the global ban system as well as determine trust
 
 ## Types
 ### PenaltyCreated
-**Indicates a new penalty has been created for a client**
+**/event/penalty** `POST`  
+Indicates a new penalty has been created for a client
 | Name         | Description                      | Type                     | Note |
 |--------------|----------------------------------|--------------------------|------|
 | Guid         | Unique identifier of the client  | GUID                     | --   |
@@ -16,18 +17,13 @@ This event data is used to feed the global ban system as well as determine trust
 | Reason       | Reason for the penalty           | String                   | --   |
 | Meta         | Additional meta about the penalty|Dictionary(String, String)| --   |
 
-**/event/penalty**
-`POST`
-
 ### PenaltyRevoked
-**Indicates a previously created penalty has been revoked and is no longer valid**
+**/event/penalty** `DELETE`  
+Indicates a previously created penalty has been revoked and is no longer valid
 | Name         | Description                     | Type | Note |
 |--------------|---------------------------------|------|------|
 | Guid         | Unique identifier of the client | GUID | --   |
 | InstanceGuid | Guid of the origin instance     | GUID | --   |
-
-**/event/penalty**
-`DELETE`
 
 ### TrustFactorChanged
 **Indicates a client's trust factor has increased by 1 point**
