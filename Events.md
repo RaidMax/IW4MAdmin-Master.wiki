@@ -15,15 +15,17 @@ Indicates a new penalty has been created for a client
 | Game            | Name of game for penalty         | String                   | --   |
 | InstanceGuid    | GUID of the origin instance      | GUID                     | --   |
 | Reason          | Reason for the penalty           | String                   | --   |
+| ActivatedAt     | Date/Time the penalty occurred   | DateTime                 | --   |
 | Meta            | Additional meta about the penalty|Dictionary(String, String)| --   |
 
 ### PenaltyRevoked
 **/event/penalty** `DELETE`  
 Indicates a previously created penalty has been revoked and is no longer valid
-| Name            | Description                     | Type | Note |
-|-----------------|---------------------------------|------|------|
-| ClientNetworkId | Unique identifier of the client | Long | --   |
-| InstanceGuid    | GUID of the origin instance     | GUID | --   |
+| Name            | Description                     | Type     | Note |
+|-----------------|---------------------------------|----------|------|
+| ClientNetworkId | Unique identifier of the client | Long     | --   |
+| InstanceGuid    | GUID of the origin instance     | GUID     | --   |
+| ActivatedAt     | Date/Time the penalty occurred  | DateTime | --   |
 
 ### TrustFactorChanged
 **Indicates a client's trust factor has increased by 1 point**
